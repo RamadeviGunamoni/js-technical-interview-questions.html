@@ -1,0 +1,630 @@
+1. what is the difference between var and let ?
+
+program:
+    var a = 10 ;
+    var a = 20 ;
+
+    let b =30;
+    b = 40;
+
+    console.log(a);
+    console.log(b);
+
+output:
+   20
+   40
+
+   
+explanation:
+ . var allows redeclaration.
+ . let does not allow redeclaration in the same scope.
+ . Both allow reassignment.
+ 
+ 
+2. what is the difference between let and const ?
+
+ program:
+   let a = 10;
+   a = 20;
+
+   const b =30;
+
+   console.log(a);
+   console.log(b);
+
+ output:
+  20
+  30
+
+ explanation:
+  .let allows changing the value.
+  .const does not allow reassignment.
+  .therefore,a becomes 20 and b remains 30.
+
+
+3.what is = = = in javascript ?
+ 
+ program:
+  let a = 10;
+  let b = "10";
+  console.log(a === b);
+ 
+ output:
+  false
+  
+ explanation:
+  . a is a Number.
+  . b is a String.
+  . === checks both value and data type.
+  . The data types are different,so the result is false.
+  
+4.what is the difference between == and === ?
+ 
+ program:
+   
+  let a =10;
+  let b ="10";
+  let c = a == b;
+  console.log(c);
+
+  output:
+   true
+
+ explanation:
+  . a = 10 -> Number
+  . b = "10" -> String.
+  . == checks only the value after type conversion.
+  . Both values are 10, so the result is true.
+  
+5. what is typeof in javascript?
+
+ program:
+
+  let a = 10;
+  let b = "Hello";
+  let c =true;
+
+  console.log(typeof a);
+  console.log(typeof b);
+  console.log(typeof c);
+
+ output:
+  Number
+  String
+  boolean
+
+ explanation:
+  .typeof is an operator.
+  .it is used to  find the data type of a variable.
+  .Number,string and Boolean are different data types.
+  
+6. what is the difference between null and underfined?
+
+ program:
+
+  let a = null;
+  let b;
+
+  console.log(a);
+  console.log(b);
+
+ output:
+  null
+  underfined
+  
+ explanation:
+  . null means an intertionally empty value.
+  . underfined means a variable is declared but no value is assigned.
+
+7.what is NaN in javascript?
+
+ program:
+ 
+ let a ="Hello"/2;
+ console.log(a);
+
+ output:
+  NaN
+
+ explanation:
+  .NaN means Not-a-Number .
+  .it represents an invalid numeric result.
+  .Here,a string cannot be divided as a valid number.
+
+8.what is the difference between + and - operators ?
+
+ program:
+  let a = 10;
+  let b = 5;
+  
+  console.log(a + b);
+  console.log(a - b);
+
+ output:
+ 15
+ 5
+ 
+ explanation:
+  . + is used for addition.
+  . - is used for subtraction.
+  . the result is 15 and 5. 
+
+9. what is the difference between ++a and a++ ?
+ 
+ program:
+  
+ let a = 10 ;
+
+ console.log(a++);
+ console.log(++a);
+
+ output:
+  10
+  12
+
+ explanation:
+  . a++ is post-increment.It returns the old value first.
+  . ++a is pre-increment.It increases the value first.
+  . Therefore,the outputs are 10 and 12.
+  
+10. what are logical operators?
+
+ program:
+ 
+  let a = 10;
+  let b = 20;
+
+  console.log(a<b && b>a);
+  console.log(a > b || b > a);
+  console.log(!(a<b));
+  
+  output:
+   true
+   ture
+   false
+
+ explanation:
+  . && means AND .Both conditions must be true.
+  . || means OR.At least one condition must be true.
+  .! means NOT.It reverses the result.
+  
+11. what is an if-else statement?
+ program:
+ 
+ let a = 10;
+ if (a > 5){
+    console.log("Greater");
+ } esle {
+    console.log("Smaller");
+ }
+
+ output:
+  Greater
+
+ Explanation:
+  . if checks the condition.
+  . If the condition is true, it executes the if block.
+  . Here, 10 is greater than 5.
+  
+12. what is a ternary operators?
+
+ program:  
+  
+  let a == 20 ;
+  let result = a >= 18 ? "Adult":"Minor";
+
+  console.log(result);
+
+  output:
+   Adult
+
+  Explanation:
+   . Ternary operator is a short form of if-else. 
+   . it checks the condition.
+   . If true,it returns Adult;otherwise, Minor.
+
+13. what is a for loop ?
+ 
+ program:
+   
+  for (let i=1;i<=5;i++){
+    console.log(i);
+  }
+
+ output:
+  1
+  2
+  3
+  4
+  5
+  
+ explanation:
+  . A for loop is used to repeat a block of code.
+  . Initially,i=1.
+  . The loop runs while i <= 5.
+  . Each time, i increases by 1.
+  
+14.what is a while loop?
+ program:
+  let i=1;
+  while(i<=3){
+    console.log(i);
+    i++;
+  }
+
+  output:
+   1
+   2
+   3
+
+ explanation:
+  . A while loop executes code while the condition is true.
+  . It checks the condition before execution.
+  . Here, the loop runs three times.
+  
+15. what is a do-while loop ?
+  program:
+   let i = 1;
+   do {
+    console.log(i);
+    i++;
+   } while (i <= 3);
+
+   output:
+    1
+    2
+    3
+  Explanation:
+   . A do-while loop executes the code first.
+   . Then it checks the condition.
+   . It executes at least one time.
+   
+16. what is a function in javascript?
+  program:
+    fuction add(){
+        let a = 10 ;
+        let b = 20 ;
+        console.log(a + b);
+    
+    }    
+    add();
+
+    output:
+     30
+
+ output:
+  30
+  
+ Explanation:
+  . A function is a block of reusable code.
+  . It performs a particular task.
+  . add() is used to call the function.
+  
+17. what are parameters and arguments ?
+ program:
+
+  function add(a,b){
+    console.log(a + b);
+  }   
+
+  add(10,20);
+
+  output:
+   30
+
+ explanation:
+  . Parameters are variables in the function definition.
+  . Arguments  are actual values passed to the function.
+  . Here, a and b are parameters.
+  . 10 and 20 are arguments.
+  
+18. what is a return statement ?
+  
+  program:
+    function add(a,b){
+        return a + b ;
+    }
+
+    console.log(add(10,20));
+
+  output:
+   30
+   
+ explanation:
+  . return sends a value back from a function.
+  . Here, the function returns the sum of two numbers.
+  . The result is 30.
+  
+19. what is an arrow function?
+  program:
+   let add =(a,b)=>{
+    return a + b ;
+   };
+
+   console.log(add(10,20));
+
+  output:
+   30
+   
+ Explanation:
+  . An arrow function is a shorter way to write a function.
+  . It uses the => symbol.  
+  . It is commonly used in modern javascript.
+
+20.what is an array ?
+ Program :
+   let a = [10,2030,40];
+   
+   console.log(a);
+   console.log(a[0]);
+
+ output:
+  [ 10,20,30,40]
+   10
+
+ explanation:
+  . An array stores multiple values in one variable.
+  . Array indexing starts from 0.
+  .a[0] returns the first element.
+
+21. what is push() in javascript?
+  program:
+    let a = [10,20,30];
+    a.push(40);
+
+    console.log(a);
+
+  output:
+   [ 10,20,30,40]   
+
+ explanation:
+   . push() adds a new element at the end of an array.
+   . here, 40 is added to the array.
+   
+22. what is pop() in javascript?
+ program:
+  let a = [10,20,30];
+  a.pop();
+  
+  console.log(a);
+
+  output:
+    [10,20] 
+
+ explanation:
+   . pop( ) removes the last element from an array.
+   . Here, 30 is removed.
+   
+23. What is map()in javascript?
+   program:
+    let a = [1,2,3];
+    let b = a.map(x => x*2);
+     
+    console.log(b);
+   
+   output:
+    [2,4,6] 
+
+  explanation:
+   . map() is an array method.
+   . It performs an operation on every element.
+   . It returns a new array.
+   . Here, every element is multiplied by 2.
+   
+24. what is forEach() in javascript?
+   program:
+     let a = [10,20,30];
+
+     a.forEach(x =>{
+        console.log(x);
+     });
+
+   output:
+    10
+    20
+    30
+    
+  explanation:
+    . forEach() executes a function for every array element.
+    . It processes elements one by one.
+    . It does not create a new array.
+
+25. what is filter() in javascript?
+   program:
+     let a = [10,15,20,25];
+     let b = a.filter(x => x > 15);
+     
+     console.log(b);
+
+  output:
+    [20,25]   
+
+  explanation:
+  . filter() is an array method.
+  . it checks a condition for every element.
+  . it returns a new array containing matching elements.
+  
+  
+26. what is an object in javascript?
+   
+    program:
+      let student ={
+        name:"Rama",
+        age:20
+      };
+
+      console.log(student.name);
+      console.log(student.age);
+
+     output:
+       Rama
+       20
+       
+    explanation:
+      . An object stores data in key-value pairs.
+      . name and age are keys.
+      . We can access values using their keys.
+      
+
+27. what is string concatenation?
+   program:
+     
+   let a = "Hello";
+   let b = "World";
+
+   console.log(a +""+ b);
+
+ output:
+   Hello World
+   
+ explanation:
+   . string concatenation means joining two or more string.
+   . the + operator joins the strings.
+   . Here, Hello and World are combined.
+   
+28. what is the  split() in javascript?   
+
+     program:
+       let a ="Hello World"
+       
+       console.log(a.split(""));
+
+    output:
+      ["Hello","World"]  
+
+   explanation:
+     .split() is a string method.
+     . it is divides a string into an array.
+     . here, the space is used as a separator.
+     
+    
+29. what is the difference between slice() and splice()?
+  program:
+    let a= [10,20,30,40];
+    
+    console.log(a.slice(1,3));
+
+    a.splice(1,2);
+    console.log(a);
+
+  output:
+    [20,30]
+     [10,40] 
+     
+     
+  explanation:
+    .slice() returns selected elements without changing the original array.
+    . splice() can add the or remove elements from the original array .
+    . here, splice removes 20 and 30.
+    
+    
+
+30. what is the DOM in javascript?   
+      program:
+       <p id="demo">Hello</p>    
+
+       <script>
+        document.getElementById("demo").innerHTML="Welcome";
+       </script>
+
+     output:
+      Welcome
+      
+    explanation:
+     . DOM stands for Document object model.
+     . it represents an HTML document as objects.
+     .javascript uses DOM to access and change HTML elements.
+     . Here, Hello is changed to Welcome.
+     
+     
+31.what is getElementById()?
+    program:
+       <p id="demo">Hello</p>    
+
+       <script>
+        document.getElementById("demo");
+        console.log(a.innerHTML);
+       </script>
+
+     output:
+       Hello
+
+    explanation:
+      .getElementById() selects an HTML element using its ID.
+      . here, it selects the paragraph with ID demo.
+      . innerHTML gets its content.
+      
+32. what are events in javascript?
+    program:
+      <button onclick="show()">Click Me</button>
+      
+      <script>
+        function show(){
+          console.log("Button Clicked");
+
+        }
+      </script>
+
+   output:
+     Button Clicked
+     
+  explanation:
+    . Events are actions performed by the user or browser.
+    . onclick is a mouse event.
+    . when the button is clicked,  the show function  executes.
+    
+33.what is addEventListener()?
+   program:
+     <button id="btn">Click Me</button>
+
+     <script>
+     document.getElementById("btn")
+     .addEventListener("click", function() {
+    console.log("Hello");
+});
+      </script>    
+
+  output:
+    Hello
+    
+  explanation:
+    .addEventListener() attaches an event to an html element.
+    
+34.what is localStorage and sessionStorage?
+     program:
+       localStorage.setItem("name", "Ram");
+       sessionStorage.setItem("city", "Hyderabad");
+
+       console.log(localStorage.getItem("name"));
+       console.log(sessionStorage.getItem("city"));  
+       
+    output:
+     Rama
+     Hyderabad
+     
+    explanation:
+     . localstorage stores data until it is removed.
+     . sessionstorage stores data for the browser tab's session.
+     . both store data as key-value pairs.
+     
+     
+35.What is JSON in javascript?
+    program:
+      let a = {
+        name: "Ram",
+        age: 20
+     };
+
+     let b = JSON.stringify(a);
+
+    console.log(b);   
+    
+    
+  output:
+   {"name":"Ram","age":20} 
+   
+   
+ explanation:
+  .JSON stands for JAVASCRIPT OBJECT NOTATION.
+  . it is used to store and exchange data .
+  . JSON.stringify() converts an object into a JSON string.
